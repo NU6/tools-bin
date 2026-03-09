@@ -1,0 +1,7 @@
+Sumary
+Device / Requirement	    File Chosen
+
+Raspberry Pi 4/5 (64-bit)	busybox-aarch64-linux-gnu
+Orange Pi Zero / Old RPi	busybox-arm-linux-gnueabihf
+Intel/AMD           	    busybox-x86_64-linux-gnu
+Router / MIPS Embedded	    busybox-mips-linux-gnu
